@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "StackCallByValue\\ARM64\\Debug\\StackCallByValue.obj",
+            "outputs": [
+                "StackCallByValue\\ARM64\\Debug\\StackCallByValue.cpp.obj.dt.module.json",
+                "StackCallByValue\\ARM64\\Debug\\StackCallByValue.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

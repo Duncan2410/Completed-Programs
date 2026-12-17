@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CulminatingDnd\\ARM64\\Debug\\CulminatingDnd.obj",
+            "outputs": [
+                "CulminatingDnd\\ARM64\\Debug\\CulminatingDnd.cpp.obj.dt.module.json",
+                "CulminatingDnd\\ARM64\\Debug\\CulminatingDnd.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

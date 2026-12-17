@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CulminatingDnd.vcxproj" Id="bfa5b491-1941-41b3-bad2-9dc76a3324c8" />
+</Solution>
