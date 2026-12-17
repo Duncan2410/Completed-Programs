@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Break\\ARM64\\Debug\\Break.obj",
+            "outputs": [
+                "Break\\ARM64\\Debug\\Break.cpp.obj.dt.module.json",
+                "Break\\ARM64\\Debug\\Break.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WhiteSpace.vcxproj" Id="a22cb6fc-265d-4176-922f-d46b9a220642" />
+</Solution>

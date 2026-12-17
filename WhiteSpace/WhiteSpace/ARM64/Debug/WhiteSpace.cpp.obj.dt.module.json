@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "WhiteSpace\\ARM64\\Debug\\WhiteSpace.obj",
+            "outputs": [
+                "WhiteSpace\\ARM64\\Debug\\WhiteSpace.cpp.obj.dt.module.json",
+                "WhiteSpace\\ARM64\\Debug\\WhiteSpace.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

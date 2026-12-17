@@ -1,0 +1,4 @@
+﻿  Break.c
+C:\Users\duste\source\repos\Break\Break.c(12,14): warning C4013: 'getline' undefined; assuming extern returning int
+Break.obj : error LNK2019: unresolved external symbol getline referenced in function main
+C:\Users\duste\source\repos\Break\ARM64\Debug\Break.exe : fatal error LNK1120: 1 unresolved externals

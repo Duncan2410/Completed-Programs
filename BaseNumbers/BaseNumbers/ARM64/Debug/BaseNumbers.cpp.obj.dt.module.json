@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "BaseNumbers\\ARM64\\Debug\\BaseNumbers.obj",
+            "outputs": [
+                "BaseNumbers\\ARM64\\Debug\\BaseNumbers.cpp.obj.dt.module.json",
+                "BaseNumbers\\ARM64\\Debug\\BaseNumbers.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
